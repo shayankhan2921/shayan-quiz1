@@ -1,0 +1,187 @@
+.admin-students {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.search-box {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.search-box input {
+  padding: 12px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font-size: 16px;
+  min-width: 300px;
+}
+
+.students-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.students-list h2 {
+  font-size: 20px;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+.students-cards {
+  display: grid;
+  gap: 16px;
+}
+
+.student-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.student-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary);
+}
+
+.student-card.selected {
+  border-color: var(--primary);
+  background: #eef2ff;
+}
+
+.student-info h3 {
+  font-size: 18px;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.student-info p {
+  color: var(--gray);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.student-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.student-stats span {
+  color: var(--gray);
+}
+
+.avg-score {
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.avg-score.good {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.avg-score.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.avg-score.poor {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.student-details {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--border);
+}
+
+.details-header h2 {
+  font-size: 20px;
+  color: var(--dark);
+  margin: 0;
+}
+
+.attempts-list {
+  display: grid;
+  gap: 16px;
+}
+
+.attempt-card {
+  background: var(--light);
+  border-radius: 8px;
+  padding: 16px;
+  border-left: 4px solid var(--primary);
+}
+
+.attempt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 8px;
+}
+
+.attempt-header h3 {
+  font-size: 16px;
+  color: var(--dark);
+  margin: 0;
+}
+
+.attempt-course {
+  color: var(--gray);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.attempt-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--gray);
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.attempt-date {
+  color: var(--gray);
+  font-size: 12px;
+}
+
+@media (max-width: 1200px) {
+  .students-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-box {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .search-box input {
+    min-width: 100%;
+  }
+}
+
